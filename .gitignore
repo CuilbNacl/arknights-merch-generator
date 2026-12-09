@@ -1,0 +1,6 @@
+# Keep release zip staging out of the Git repository tree
+# (Upload release_package/*.zip manually to GitHub Releases instead)
+release_package/
+_release_stage/
+.DS_Store
+Thumbs.db
